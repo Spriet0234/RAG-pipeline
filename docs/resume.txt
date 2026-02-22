@@ -1,0 +1,67 @@
+SANTIAGO PRIETO
+915-329-2642 | spriet0234@gmail.com | linkedin.com/in/spr15
+EDUCATION
+University of Texas at San Antonio B.S. in Computer Science Aug 2020 – Aug 2024
+GPA: 3.65
+Coursework: Analysis of Algorithms, Software Engineering, Cloud Computing, Operating Systems, Data Science, Data
+Structures, Computer Architecture
+SKILLS
+Languages: Java, Python, JavaScript, C#, SQL, C++
+Software/Frameworks: React, Docker, Spring Boot, Flask, PostgreSQL, Node.js, Next.js, LangChain, Retrieval
+Augmented Generation (RAG)
+Developer Tools: Git, AWS, Vercel, Visual Studio Code
+EXPERIENCE
+Software/Applications Engineer Aug 2024 - Present
+Mechdyne, Houston, TX
+●
+Engineered full-stack A V control systems using C# and React/Typescript, enabling low latency communication
+with devices over various network protocols.
+●
+Delivered 30+ A V system deployments by integrating hardware control logic, UI/UX workflows, and diagnostics
+into cohesive solutions tailored to each client’s requirements.
+●
+Developed and led initiatives to create in-house software to manage audio & video systems
+Software Engineer Intern Jun 2023 – Aug 2023
+Publicis Sapient, New York, NY
+●
+Built a full-stack AI-powered chatbot application using Vertex AI, Firebase, and React, enabling users to ask
+questions, retrieve documents, and perform task automation in real time.
+●
+Designed and implemented the appointment scheduling flow, including time slot parsing, conflict detection, and
+calendar integration.
+●
+Created routing logic in JavaScript to distinguish between conversational AI and structured query workflows,
+improving intent accuracy and reducing misrouted requests by 50%.
+Software Engineer Intern Jan 2023 – May 2023
+Resilience Inc, Tampa, FL
+●
+Led a team of fellow interns in the front-end development of My AIMEE, an emotional intelligence mobile app
+built with React Native and JavaScript.
+●
+Implemented AI-driven content delivery via REST APIs, enabling content delivery via REST APIs, real-time
+generation of personalized mental health prompts, exercises, and coping strategies.
+PROJECTS
+Meeting Scribe June 2025 – Present
+●
+Built a headless Zoom meeting bot hosted on AWS EC2 using the Zoom Linux SDK in C++, enabling automated
+meeting joins, real time audio capture, and transcription through Deepgram, with recordings and summaries
+stored in AWS S3 using OpenAI for post meeting analysis.
+●
+Designed a scalable controller/worker architecture in Node.js that created Dockerized bots on demand, exposes
+RESTful APIs for frontend integration, and manager worker orchestration and lifecycle monitoring.
+●
+Developed a Next.js frontend hosted on Vercel with optimized static and dynamic rendering for faster load times,
+integrating RESTful APIs to display real-time backend job statuses and meeting progress.
+CloudTranscode
+– cloud-transcode.vercel.app April 2025 – Present
+●
+Designed and developed a full-stack media transcoding web application enabling users to optimize and convert
+media files through a modern React interface.
+●
+Reduced average job processing time by over 70% using Spring Boot’s multithreading and distributed
+microservices architecture.
+●
+●
+Implemented a robust job queuing system (RabbitMQ) to efficiently manage and scale file processing workloads.
+Integrated Firebase and PostgreSQL for secure file storage, metadata management, and real-time status tracking
+of jobs.
